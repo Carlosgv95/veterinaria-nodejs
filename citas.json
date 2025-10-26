@@ -1,0 +1,18 @@
+[
+  {
+    "nombreAnimal": "Benito",
+    "edadAnimal": "2 años",
+    "tipoAnimal": "perro",
+    "colorAnimal": "blanco",
+    "enfermedad": "vomitos",
+    "fechaRegistro": "26/10/2025, 10:22:24"
+  },
+  {
+    "nombreAnimal": "Julieta",
+    "edadAnimal": "6 años",
+    "tipoAnimal": "perro",
+    "colorAnimal": "amarillo",
+    "enfermedad": "moquillo",
+    "fechaRegistro": "26/10/2025, 10:28:43"
+  }
+]
